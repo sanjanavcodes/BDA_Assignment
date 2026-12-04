@@ -1,0 +1,38 @@
+[
+  {
+    "student_id": 1001,
+    "name": "Ananya",
+    "department": "CSE",
+    "cgpa": 9.12
+  },
+  {
+    "student_id": 1002,
+    "name": "Rahul",
+    "department": "ECE",
+    "cgpa": 8.45
+  },
+  {
+    "student_id": 1003,
+    "name": "Meera",
+    "department": "ISE",
+    "cgpa": 8.9
+  },
+  {
+    "student_id": 1004,
+    "name": "Arjun",
+    "department": "ME",
+    "cgpa": 7.6
+  },
+  {
+    "student_id": 1005,
+    "name": "Kiran",
+    "department": "CSE",
+    "cgpa": 8.75
+  },
+  {
+    "student_id": 1006,
+    "name": "Sneha",
+    "department": "ECE",
+    "cgpa": 8.2
+  }
+]

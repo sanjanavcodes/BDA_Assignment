@@ -1,0 +1,23 @@
+[
+  {
+    "id": "T5001",
+    "amount": 2500,
+    "status": "Success"
+  },
+  {
+    "id": "T5002",
+    "amount": 3200,
+    "status": "Success"
+  },
+  {
+    "id": "T5003",
+    "amount": 4595,
+    "status": "Success",
+    "coupon": "FESTIVE10"
+  },
+  {
+    "id": "T5004",
+    "amount": 1800,
+    "status": "Failed"
+  }
+]
